@@ -26,9 +26,9 @@ From local-first research tools and Windows networking utilities to multi-agent 
 | 🤖 **[Feyzullah Agents](https://github.com/Bluetwinklez/feyzullah-agents)** | Multi-agent AI workspace combining planning, execution and Noesis knowledge base integration. | JavaScript · Node.js |
 | 🏢 **[Feyzullah Office](https://github.com/Bluetwinklez/feyzullah-office)** | Pixel-art Windows desktop workspace for running Claude Code, Codex and Antigravity CLI agents together. | Electron · JavaScript |
 
-## Craft App Suite
+## Lantern
 
-[Craft Hub](https://github.com/Bluetwinklez/craft-launcher) installs and updates the suite on Windows x64. The [catalog tracker](https://github.com/Bluetwinklez/craft-updater) records release checks. Explore [WordCraft](https://github.com/Bluetwinklez/wordcraft), [GridCraft](https://github.com/Bluetwinklez/gridcraft), [DeckCraft](https://github.com/Bluetwinklez/deckcraft) and [PDFCraft](https://github.com/Bluetwinklez/pdfcraft).
+[Lantern](https://github.com/Bluetwinklez/lantern) installs and updates my apps on Windows x64 from a [signed catalog](https://github.com/Bluetwinklez/lantern-catalog): Noesis, Feyzullah Ofis, [Lantern Music](https://github.com/Bluetwinklez/lantern-music) and GoodbyeDPI-TR.
 
 ## Other repositories
 
