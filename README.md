@@ -1,14 +1,10 @@
 <div align="center">
 
-# Hey, I’m Bluetwinklez 👋
+# Bluetwinklez
 
-**Building practical software for desktop, mobile, the web and developer workflows.**
+I build Windows apps, local-first research tools and software for Turkish pharmacies.
 
-From local-first research tools and Windows networking utilities to multi-agent workspaces and mobile apps — I focus on turning ideas into usable projects with clear setup instructions, automated checks and reviewable changes.
-
-![Python](https://img.shields.io/badge/Python-3776AB?logo=python&logoColor=white) ![TypeScript](https://img.shields.io/badge/TypeScript-3178C6?logo=typescript&logoColor=white) ![JavaScript](https://img.shields.io/badge/JavaScript-F7DF1E?logo=javascript&logoColor=black) ![PowerShell](https://img.shields.io/badge/PowerShell-5391FE?logo=powershell&logoColor=white) ![Rust](https://img.shields.io/badge/Rust-000000?logo=rust&logoColor=white) ![Flutter](https://img.shields.io/badge/Flutter-02569B?logo=flutter&logoColor=white) ![SQLite](https://img.shields.io/badge/SQLite-003B57?logo=sqlite&logoColor=white)
-
-[**Browse repositories**](https://github.com/Bluetwinklez?tab=repositories) · [**Featured projects**](#featured-projects) · [**Security reporting**](SECURITY.md)
+[**Lantern**](#lantern) · [**Featured projects**](#featured-projects) · [**More tools**](#other-repositories) · [**All repositories**](https://github.com/Bluetwinklez?tab=repositories)
 
 </div>
 
@@ -28,7 +24,15 @@ From local-first research tools and Windows networking utilities to multi-agent 
 
 ## Lantern
 
-[Lantern](https://github.com/Bluetwinklez/lantern) installs and updates my apps on Windows x64 from a [signed catalog](https://github.com/Bluetwinklez/lantern-catalog): Noesis, Feyzullah Ofis, [Lantern Music](https://github.com/Bluetwinklez/lantern-music) and GoodbyeDPI-TR.
+[Download Lantern for Windows x64](https://github.com/Bluetwinklez/lantern/releases/latest) to install and update apps from the [signed catalog](https://github.com/Bluetwinklez/lantern-catalog/tree/main/catalog/stable).
+
+| Use case | Apps in the catalog |
+| --- | --- |
+| Documents and presentations | [Word](https://github.com/Bluetwinklez/lantern-word) · [Grid](https://github.com/Bluetwinklez/lantern-grid) · [Deck](https://github.com/Bluetwinklez/lantern-deck) · [PDF](https://github.com/Bluetwinklez/lantern-pdf) |
+| Design and media | [Photo](https://github.com/Bluetwinklez/lantern-photo) · [Fig](https://github.com/Bluetwinklez/lantern-fig) · [Design](https://github.com/Bluetwinklez/lantern-design) · [Film](https://github.com/Bluetwinklez/lantern-film) · [Music](https://github.com/Bluetwinklez/lantern-music) |
+| Research and utilities | [Noesis](https://github.com/Bluetwinklez/noesis) · [Feyzullah Ofis](https://github.com/Bluetwinklez/feyzullah-office) · [GoodbyeDPI-TR](https://github.com/Bluetwinklez/goodbyedpi-tr) |
+
+Explore the [launcher source](https://github.com/Bluetwinklez/lantern), [shared libraries](https://github.com/Bluetwinklez/lantern-libs) and the separate [Vector](https://github.com/Bluetwinklez/lantern-vector) and [Reels](https://github.com/Bluetwinklez/lantern-reels) projects.
 
 ## Other repositories
 
@@ -42,19 +46,6 @@ From local-first research tools and Windows networking utilities to multi-agent 
 | **[Minecraft AI Agent](https://github.com/Bluetwinklez/minecraft-ai-agent)** | AI agent mod prototype (active work tracked in pull requests) |
 | **[Vibecoded](https://github.com/Bluetwinklez/vibecoded)** | Project proposal under review |
 
-## What I focus on
+## Security
 
-- **Local-first products:** desktop and utility tools that keep core data on the user’s machine.
-- **Agent-assisted engineering:** multi-agent orchestration, human review gates and reproducible workflows.
-- **Cross-platform delivery:** Windows, browser extensions, web, iOS and Android.
-- **Engineering hygiene:** automated CI, secret scanning, explicit limitations and verifiable releases.
-
-## Languages & security
-
-Documentation is maintained in English, with Turkish interfaces or companion guides (`README.tr.md`) for Turkish-focused tools. For sensitive findings, please follow [SECURITY.md](SECURITY.md) instead of posting credentials or exploit details in public issues.
-
-<div align="center">
-
-[Repositories](https://github.com/Bluetwinklez?tab=repositories) · [Security policy](SECURITY.md) · [Security audit scope](SECURITY_AUDIT.md)
-
-</div>
+For private reporting instructions, see the [security policy](https://github.com/Bluetwinklez/Bluetwinklez/blob/main/SECURITY.md) and [audit scope](https://github.com/Bluetwinklez/Bluetwinklez/blob/main/SECURITY_AUDIT.md).
