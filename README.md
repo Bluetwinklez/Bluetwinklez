@@ -24,7 +24,7 @@ I build Windows apps, local-first research tools and software for Turkish pharma
 
 ## Lantern
 
-[Download Lantern for Windows x64](https://github.com/Bluetwinklez/lantern/releases/latest) to install and update apps from the [signed catalog](https://github.com/Bluetwinklez/lantern-catalog/tree/main/catalog/stable).
+[Download Lantern for Windows x64](https://github.com/Bluetwinklez/lantern/releases/latest) to install and update apps from the [signed catalog](https://github.com/LanternSuite/lantern-catalog/tree/main/catalog/stable).
 
 | Use case | Apps in the catalog |
 | --- | --- |
@@ -32,7 +32,7 @@ I build Windows apps, local-first research tools and software for Turkish pharma
 | Design and media | [Photo](https://github.com/Bluetwinklez/lantern-photo) · [Fig](https://github.com/Bluetwinklez/lantern-fig) · [Design](https://github.com/Bluetwinklez/lantern-design) · [Film](https://github.com/Bluetwinklez/lantern-film) · [Music](https://github.com/Bluetwinklez/lantern-music) |
 | Research and utilities | [Noesis](https://github.com/Bluetwinklez/noesis) · [Feyzullah Ofis](https://github.com/Bluetwinklez/feyzullah-office) · [GoodbyeDPI-TR](https://github.com/Bluetwinklez/goodbyedpi-tr) |
 
-Explore the [launcher source](https://github.com/Bluetwinklez/lantern), [shared libraries](https://github.com/Bluetwinklez/lantern-libs) and the separate [Vector](https://github.com/Bluetwinklez/lantern-vector) and [Reels](https://github.com/Bluetwinklez/lantern-reels) projects.
+Explore [LanternSuite](https://github.com/LanternSuite), the [launcher source](https://github.com/Bluetwinklez/lantern), [shared libraries](https://github.com/LanternSuite/lantern-libs) and the separate [Vector](https://github.com/LanternSuite/lantern-vector) and [Reels](https://github.com/LanternSuite/lantern-reels) projects.
 
 ## Other repositories
 
